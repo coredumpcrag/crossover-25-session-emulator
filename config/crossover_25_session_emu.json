@@ -1,0 +1,7 @@
+{
+  "package": "crossover-25-session-emulator",
+  "target": "CrossOver 25 Session Manager Configuration Utility",
+  "version": "v3.6.3",
+  "arch": "x86_64",
+  "salt": "9167d6"
+}
