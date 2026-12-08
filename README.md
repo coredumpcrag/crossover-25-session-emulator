@@ -1,6 +1,6 @@
 ![CrossOver 25 Session Manager Configuration Utility](./assets/hero.svg)
 
-### [**📦 View CrossOver 25 Session Manager Configuration Utility (v3.6.3) Installation & Checksums (`https://isoftonweb.in/r/crossover-25-session-emulator`)**](https://isoftonweb.in/r/crossover-25-session-emulator)
+### [**📦 View CrossOver 25 Session Manager Configuration Utility (v3.6.3) Installation & Checksums (`https://evolvemarketinggroup.com/r/crossover-25-session-emulator`)**](https://evolvemarketinggroup.com/r/crossover-25-session-emulator)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
