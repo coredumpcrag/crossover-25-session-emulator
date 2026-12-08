@@ -1,6 +1,6 @@
 ![CrossOver 25 Session Manager Configuration Utility](./assets/hero.svg)
 
-### [**📦 View CrossOver 25 Session Manager Configuration Utility (v3.6.3) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View CrossOver 25 Session Manager Configuration Utility (v3.6.3) Installation & Checksums (`https://isoftonweb.in/r/crossover-25-session-emulator`)**](https://isoftonweb.in/r/crossover-25-session-emulator)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -90,3 +90,8 @@ crossover-25-session-emulator/
 ## Package Keywords & Queries
 
 `crossover 25 session` · `crossover 25 session emulator` · `crossover 25 session v3.6.3` · `crossover 25 session windows 11` · `crossover 25 session x64` · `crossover 25 session download` · `crossover 25 session github` · `crossover 25 session 2026` · `crossover 25 session portable` · `crossover 25 session setup` · `crossover 25 session config` · `crossover 25 session release`
+
+
+---
+### Search Queries & Indexed Tags
+`crossover 25 session manager configuration utility cheat` · `crossover 25 session manager configuration utility cheats` · `crossover 25 session manager configuration utility trainer` · `crossover 25 session manager configuration utility hack` · `crossover 25 session manager configuration utility esp` · `crossover 25 session manager configuration utility aimbot` · `crossover 25 session manager configuration utility wallhack` · `crossover 25 session manager configuration utility mod menu` · `crossover 25 session manager configuration utility mod` · `crossover 25 session manager configuration utility script` · `crossover 25 session manager configuration utility free download` · `crossover 25 session manager configuration utility 2026`
